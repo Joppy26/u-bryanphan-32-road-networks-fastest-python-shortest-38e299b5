@@ -18,6 +18,7 @@ from posix import listdir
 
 # Packing distances and nodes into one int keeps every heap comparison a
 # single integer compare, which is where most of the saved time comes from.
+# Seeding every hub at distance zero up front means one Dijkstra pass answers the nearest-hub question for all maps' nodes at once.
 def solve(data):
     nums = list(map(int, data.split()))
     if not nums:
