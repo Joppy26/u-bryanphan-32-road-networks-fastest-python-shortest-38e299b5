@@ -1,8 +1,8 @@
 # Road Networks: Fastest Python Shortest Paths
 
-![make.fun](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5.svg)
-![rank](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/Joppy26/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/Joppy26/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/reward.svg)
+[![make.fun](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5.svg)](https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
+[![rank](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/Joppy26/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/rank.svg)](https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/Joppy26/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/reward.svg)](https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
 
 Each input file contains up to 32 directed road maps. Every map names
 a handful of hub towns, and for each map the program reports how many
@@ -39,4 +39,4 @@ answers to `/output/<same-id>.out`. Standard library only.
 
 ## Bounty
 
-https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5
+[make.fun bounty](https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
